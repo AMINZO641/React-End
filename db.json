@@ -1,0 +1,34 @@
+{
+  "notices": [
+    {
+      "id": "6004",
+      "title": "Health Awareness Camp",
+      "message": "Free health checkups available for all community members",
+      "date": "15/01/2026"
+    },
+    {
+      "id": "5080",
+      "title": "Scholarship Opportunity",
+      "message": "Apply early – limited scholarships available for students",
+      "date": "20/01/2026"
+    },
+    {
+      "id": "d4a0",
+      "title": "Vaccination Drive",
+      "message": "Protect yourself and your family – vaccines available",
+      "date": "18/01/2026"
+    },
+    {
+      "id": "fcfe",
+      "title": "Community Clean-Up Day",
+      "message": "Join us to keep our neighborhood clean and safe",
+      "date": "22/01/2026"
+    },
+    {
+      "id": "dc08",
+      "title": "Youth Training Program",
+      "message": "Skill development training for young people",
+      "date": "25/01/2026"
+    }
+  ]
+}
