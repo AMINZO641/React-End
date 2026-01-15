@@ -7,7 +7,7 @@ const Navbar = ({ isAuthenticated, handleLogout }) => {
     <>
     <div className=' flex flex-row bg-blue-900 justify-between items-center'>
      <div className='flex flex-row items-center p-2 gap-3'>
-                        <img src="https://th.bing.com/th?q=Community+Aid+Post+Icon&w=120&h=120&c=1&rs=1&qlt=70&o=7&cb=1&pid=InlineBlock&rm=3&mkt=en-WW&cc=KE&setlang=en&adlt=moderate&t=1&mw=247" alt="" 
+                        <img src="https://img.freepik.com/premium-vector/blue-white-logo-with-letter-c-it_65335-1979.jpg?w=2000" alt="" 
                              className=" bg-cover bg-center h-[9vh] "
                                      />
              <h1 className="text-white font-bold text-lg cursor-default">CIVIC <br /> <p className="text-green-400">NOTICE</p></h1>
